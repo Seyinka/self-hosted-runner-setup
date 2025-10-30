@@ -1,0 +1,21 @@
+name: Seyitan's Self-Hosted Runner
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  test:
+    name: Running on Self-Hosted Runner
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Running sample script
+        run: |
+          echo "GitHub Actions is running on Seyitan's self-hosted runner!"
+          uname -a
+          echo "All systems are working"
+    
